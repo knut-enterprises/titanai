@@ -1,0 +1,57 @@
+# TitanAI checks, run by Codemagic from the copy of this repo on the Hetzner
+# server (git.2-29-174-220.sslip.io). GitHub is only the backup.
+# Each push to main on the Hetzner copy calls Codemagic; this runs only when
+# the model, training, data, scripts or configs change.
+
+workflows:
+  titanai-ci:
+    name: TitanAI training pipeline check
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    triggering:
+      events: [push]
+      branch_patterns:
+        - pattern: main
+          include: true
+      cancel_previous_builds: true
+    when:
+      changeset:
+        includes: ["model/**", "training/**", "data/**", "scripts/**", "configs/**", "codemagic.yaml"]
+    scripts:
+      - name: Confirm repository structure
+        script: |
+          for f in model/titan_model.py training/sft_trainer.py training/dpo_trainer.py \
+                   scripts/upscale_to_3b.py scripts/validate_training_pipeline.py \
+                   scripts/smoke_training_pipeline.py scripts/validate_reasoning_datasets.py \
+                   data/sft/titan_complex_commonsense_v1.jsonl data/sft/titan_longitudinal_reflection_v1.jsonl \
+                   configs/titan_reasoning_sft_v1.yaml; do
+            test -f "$f" || { echo "missing $f"; exit 1; }
+          done
+      - name: Python 3.11 and smoke-test packages
+        script: |
+          python3.11 -m venv "$CM_BUILD_DIR/.venv" 2>/dev/null || python3 -m venv "$CM_BUILD_DIR/.venv"
+          . "$CM_BUILD_DIR/.venv/bin/activate"
+          python -m pip install --quiet --upgrade pip
+          python -m pip install --quiet torch tokenizers pyyaml numpy
+          echo "PATH=$CM_BUILD_DIR/.venv/bin:$PATH" >> "$CM_ENV"
+      - name: Compile critical Python modules
+        script: |
+          python -m py_compile model/titan_model.py training/sft_trainer.py training/dpo_trainer.py \
+            data/sft_dataset.py data/dpo_dataset.py scripts/upscale_to_3b.py scripts/run_sft_v2.py \
+            scripts/run_dpo.py scripts/validate_training_pipeline.py scripts/validate_reasoning_datasets.py \
+            scripts/smoke_training_pipeline.py
+      - name: Validate reasoning datasets
+        script: python scripts/validate_reasoning_datasets.py
+      - name: Miniature end-to-end training run
+        script: python scripts/smoke_training_pipeline.py
+      - name: Check the smoke-test result
+        script: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          result = json.loads(Path('artifacts/smoke_training_pipeline/result.json').read_text())
+          assert result['status'] == 'passed', result
+          print(json.dumps(result, indent=2))
+          PY
+    artifacts:
+      - artifacts/smoke_training_pipeline/**
