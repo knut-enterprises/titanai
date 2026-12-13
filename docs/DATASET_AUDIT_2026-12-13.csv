@@ -1,0 +1,248 @@
+verdict,file,rows,usable,shape,median_answer_chars,exact_dup_pct,same_answer_pct,templated_pct,truncated_pct,short_pct,empty_pct,placeholder_pct,issues
+FAIL,data/upgrades/hackersignal_benchmark.jsonl,5623,5623,messages,1513,33.8,33.8,0.2,64.1,0.0,0.0,2.2,33.8% exact duplicates; 33.8% reuse an identical answer; 64.1% look cut off; 2.2% placeholder text
+FAIL,data/sft/titan_inference_v2/train-00001-of-00010.jsonl,4635,4635,messages,48,0.0,73.9,46.9,0.0,46.2,0.0,0.0,73.9% reuse an identical answer; 46.9% share a templated opening; 46.2% very short answers
+FAIL,data/sft/titan_inference_v2/train-00002-of-00010.jsonl,4635,4635,messages,48,0.0,73.2,47.8,0.0,45.8,0.0,0.0,73.2% reuse an identical answer; 47.8% share a templated opening; 45.8% very short answers
+FAIL,data/sft/titan_inference_v2/train-00003-of-00010.jsonl,4635,4635,messages,46,0.0,72.5,46.0,0.0,46.9,0.0,0.0,72.5% reuse an identical answer; 46.0% share a templated opening; 46.9% very short answers
+FAIL,data/sft/titan_inference_v2/train-00004-of-00010.jsonl,4635,4635,messages,46,0.0,74.0,47.2,0.0,46.9,0.0,0.0,74.0% reuse an identical answer; 47.2% share a templated opening; 46.9% very short answers
+FAIL,data/sft/titan_inference_v2/train-00005-of-00010.jsonl,4635,4635,messages,48,0.0,73.4,47.2,0.0,46.3,0.0,0.0,73.4% reuse an identical answer; 47.2% share a templated opening; 46.3% very short answers
+FAIL,data/sft/titan_inference_v2/train-00006-of-00010.jsonl,4635,4635,messages,46,0.0,72.4,46.7,0.0,46.1,0.0,0.0,72.4% reuse an identical answer; 46.7% share a templated opening; 46.1% very short answers
+FAIL,data/sft/titan_inference_v2/train-00007-of-00010.jsonl,4635,4635,messages,46,0.0,73.5,46.7,0.0,46.5,0.0,0.0,73.5% reuse an identical answer; 46.7% share a templated opening; 46.5% very short answers
+FAIL,data/sft/titan_inference_v2/train-00008-of-00010.jsonl,4635,4635,messages,48,0.0,73.2,47.3,0.0,45.7,0.0,0.0,73.2% reuse an identical answer; 47.3% share a templated opening; 45.7% very short answers
+FAIL,data/sft/titan_inference_v2/train-00009-of-00010.jsonl,4635,4635,messages,48,0.0,72.9,46.8,0.0,45.8,0.0,0.0,72.9% reuse an identical answer; 46.8% share a templated opening; 45.8% very short answers
+FAIL,data/sft/titan_inference_v2/train-00010-of-00010.jsonl,4635,4635,messages,48,0.0,73.0,46.9,0.0,46.2,0.0,0.0,73.0% reuse an identical answer; 46.9% share a templated opening; 46.2% very short answers
+FAIL,data/upgrades/upgrade_mtr.jsonl,3000,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3000 unreadable records
+FAIL,data/upgrades/upgrade_rat.jsonl,3000,1,messages,1288,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2999 unreadable records
+FAIL,data/upgrades/upgrade_syn.jsonl,3000,3,messages,832,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2997 unreadable records
+FAIL,data/sft/titan_inference_v2/test.jsonl,2575,2575,messages,48,0.0,69.7,47.1,0.0,46.1,0.0,0.0,69.7% reuse an identical answer; 47.1% share a templated opening; 46.1% very short answers
+FAIL,data/sft/titan_inference_v2/validation.jsonl,2575,2575,messages,48,0.0,69.4,46.9,0.0,46.1,0.0,0.0,69.4% reuse an identical answer; 46.9% share a templated opening; 46.1% very short answers
+FAIL,data/upgrades/upgrade_an.jsonl,2000,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2000 unreadable records
+FAIL,data/upgrades/upgrade_ctf.jsonl,2000,5,messages,954,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1995 unreadable records
+FAIL,data/upgrades/upgrade_evo.jsonl,2000,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2000 unreadable records
+FAIL,data/upgrades/upgrade_mal.jsonl,2000,5,messages,960,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1995 unreadable records
+FAIL,data/upgrades/upgrade_mob.jsonl,2000,5,messages,869,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1995 unreadable records
+FAIL,data/upgrades/upgrade_stag.jsonl,2000,3,messages,1181,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1997 unreadable records
+FAIL,data/upgrades/upgrade_win.jsonl,2000,3,messages,721,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1997 unreadable records
+FAIL,data/exclusions_applied_sciences.jsonl,11,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11 unreadable records
+FAIL,data/exclusions_cs.jsonl,11,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11 unreadable records
+FAIL,data/exclusions_premium.jsonl,9,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9 unreadable records
+FAIL,data/exclusions.jsonl,3,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3 unreadable records
+FAIL,data/exclusions_engineering.jsonl,3,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3 unreadable records
+FAIL,data/exclusions_world_politics.jsonl,3,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3 unreadable records
+FAIL,data/exclusions_biz_rd.jsonl,2,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2 unreadable records
+FAIL,logs/self_improve/cycles.jsonl,2,0,-,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2 unreadable records
+CHECK,data/upgrades/hackersignal_10k.jsonl,9667,9667,messages,293,0.0,0.0,0.0,22.2,0.0,0.0,0.7,22.2% look cut off
+CHECK,data/sft/titan_subject_expansion_v1/train.jsonl,2880,2880,messages,569,0.0,25.9,27.3,0.0,0.0,0.0,0.0,25.9% reuse an identical answer
+CHECK,data/upgrades/upgrade_f.jsonl,919,919,messages,1974,0.0,0.0,0.0,0.0,0.0,0.0,2.6,2.6% placeholder text
+CHECK,data/upgrades/upgrade_hf_code_python.jsonl,430,430,messages,925,0.0,0.0,0.0,0.0,0.0,0.0,1.9,1.9% placeholder text
+CHECK,data/upgrades/upgrade_mathematics.jsonl,273,273,messages,713,0.0,0.0,0.0,0.0,0.0,0.0,1.5,1.5% placeholder text
+CHECK,data/sft/titan_subject_expansion_v1/test.jsonl,160,160,messages,570,0.0,21.2,26.9,0.0,0.0,0.0,0.0,21.2% reuse an identical answer
+CHECK,data/sft/titan_subject_expansion_v1/validation.jsonl,160,160,messages,549,0.0,13.1,12.5,0.0,0.0,0.0,0.0,13.1% reuse an identical answer
+CHECK,data/upgrades/upgrade_n.jsonl,45,45,messages,1505,0.0,0.0,0.0,0.0,0.0,0.0,4.4,4.4% placeholder text
+CHECK,data/upgrades/upgrade_osint_expanded.jsonl,30,30,messages,785,0.0,0.0,0.0,0.0,0.0,0.0,3.3,3.3% placeholder text
+CHECK,data/upgrades/archibald_cybersecurity_expanded.jsonl,10,10,messages,1274,0.0,0.0,0.0,0.0,0.0,0.0,10.0,10.0% placeholder text
+CHECK,data/upgrades/upgrade_deception_detection.jsonl,6,6,messages,1667,0.0,0.0,0.0,16.7,0.0,0.0,0.0,16.7% look cut off
+CHECK,data/upgrades/upgrade_active_directory.jsonl,4,4,messages,1621,0.0,0.0,0.0,75.0,0.0,0.0,0.0,75.0% look cut off
+CHECK,data/upgrades/upgrade_cloud_pentesting.jsonl,4,4,messages,1747,0.0,0.0,0.0,50.0,0.0,0.0,0.0,50.0% look cut off
+CHECK,data/upgrades/upgrade_crypto_attacks.jsonl,3,3,messages,1602,0.0,0.0,0.0,0.0,0.0,0.0,33.3,33.3% placeholder text
+CHECK,data/upgrades/upgrade_threat_hunting_dfir.jsonl,3,3,messages,1958,0.0,0.0,0.0,33.3,0.0,0.0,0.0,33.3% look cut off
+CHECK,data/upgrades/upgrade_cb_expanded.jsonl,1,1,messages,1344,0.0,0.0,0.0,0.0,0.0,0.0,100.0,100.0% placeholder text
+PASS,data/upgrades/upgrade_fin.jsonl,3500,3500,messages,730,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_br.jsonl,1222,1222,messages,720,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_dir.jsonl,830,830,messages,734,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_documentary.jsonl,826,826,messages,773,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_geopolitics.jsonl,735,735,messages,739,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_law.jsonl,707,707,messages,734,0.0,0.0,0.0,0.0,0.0,0.0,0.1,
+PASS,data/upgrades/upgrade_communication.jsonl,689,689,messages,741,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_linguistics.jsonl,686,686,messages,762,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_biology.jsonl,677,677,messages,804,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_chemistry.jsonl,624,624,messages,797,0.0,0.0,0.0,0.0,0.0,0.0,0.2,
+PASS,data/upgrades/upgrade_climate.jsonl,624,624,messages,756,0.0,0.0,0.0,0.0,0.0,0.0,0.2,
+PASS,data/upgrades/upgrade_film_pitch_materials.jsonl,566,566,messages,772,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_business.jsonl,551,551,messages,819,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_multiformat.jsonl,527,527,messages,805,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_astronomy.jsonl,501,501,messages,770,0.0,0.0,0.0,0.0,0.0,0.0,0.8,
+PASS,data/upgrades/upgrade_physics.jsonl,495,495,messages,746,0.0,0.0,0.0,0.0,0.0,0.0,0.2,
+PASS,data/upgrades/upgrade_film_ops.jsonl,471,471,messages,734,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_tech_analysis.jsonl,470,470,messages,723,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_set_leadership.jsonl,391,391,messages,805,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_leadership.jsonl,387,387,messages,756,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_international.jsonl,382,382,messages,719,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_script_craft.jsonl,377,377,messages,827,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_trading_psych.jsonl,374,374,messages,780,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_write.jsonl,373,373,messages,690,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_literature.jsonl,349,349,messages,838,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_edit.jsonl,339,339,messages,754,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_psychology.jsonl,312,312,messages,774,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_real_estate.jsonl,312,312,messages,731,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ai_fundamentals.jsonl,301,301,messages,726,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_social_ads.jsonl,299,299,messages,763,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_wellness.jsonl,291,291,messages,755,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_trust_rapport.jsonl,277,277,messages,821,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_neuroscience.jsonl,266,266,messages,881,0.0,0.0,0.0,0.0,0.0,0.0,0.8,
+PASS,data/upgrades/upgrade_cinematography.jsonl,244,244,messages,735,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_finishing.jsonl,231,231,messages,719,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_social_media.jsonl,229,229,messages,771,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_digital_social_intel.jsonl,226,226,messages,805,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_personal_dev.jsonl,211,211,messages,780,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_prod.jsonl,204,204,messages,754,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_economics.jsonl,197,197,messages,687,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_sound.jsonl,188,188,messages,749,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_hf_code_general.jsonl,183,183,messages,922,0.0,0.0,0.0,0.0,0.0,0.0,0.5,
+PASS,data/upgrades/upgrade_cold_reading.jsonl,180,180,messages,735,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_social_eng.jsonl,174,174,messages,690,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_theory.jsonl,163,163,messages,803,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_animation.jsonl,149,149,messages,764,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_trend_analysis.jsonl,134,134,messages,813,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_nonverbal_intel.jsonl,125,125,messages,751,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_deals.jsonl,122,122,messages,755,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_academic_research.jsonl,90,90,messages,747,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_exploit_defense.jsonl,87,87,messages,733,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_kabbalah.jsonl,86,86,messages,703,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_production_design.jsonl,85,85,messages,753,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_distrib_ch.jsonl,77,77,messages,841,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_research_methods.jsonl,71,71,messages,719,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/sft/titan_complex_commonsense_v1.jsonl,68,68,messages,121,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ai_biz_strategy.jsonl,68,68,messages,701,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_website_building.jsonl,64,64,messages,652,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_post_workflow.jsonl,62,62,messages,732,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ai_llm_arch.jsonl,57,57,messages,703,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cpp_lang.jsonl,55,55,messages,653,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_camera_tech.jsonl,54,54,messages,711,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cyber_recon_adv.jsonl,43,43,messages,748,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_development.jsonl,43,43,messages,670,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_g.jsonl,42,42,messages,1863,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ai_engineering.jsonl,41,41,messages,738,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_vfx_pipeline.jsonl,41,41,messages,689,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_computer_arch.jsonl,37,37,messages,717,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_digital_forensics.jsonl,36,36,messages,736,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_interpersonal_intel.jsonl,35,35,messages,629,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_b.jsonl,34,34,messages,1746,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bq.jsonl,34,34,messages,1787,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_electronic_warfare.jsonl,30,30,messages,766,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_system_design_v2.jsonl,30,30,messages,266,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_h.jsonl,29,29,messages,1556,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cpp.jsonl,28,28,messages,1177,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_electronics.jsonl,28,28,messages,757,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_i.jsonl,28,28,messages,1892,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/sft/defensive_security_foundations_v1/curated_seed.jsonl,24,24,messages,311,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/sft/titan_longitudinal_reflection_v1.jsonl,24,24,messages,138,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_j.jsonl,24,24,messages,1840,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_web_dev.jsonl,24,24,messages,650,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bs.jsonl,23,23,messages,842,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_telecom.jsonl,23,23,messages,633,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/sft/archibald_cybersecurity.jsonl,21,21,messages,719,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/sft/virelle_cinema.jsonl,20,20,messages,870,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bt.jsonl,20,20,messages,983,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_k.jsonl,20,20,messages,1802,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_wifi_internet.jsonl,20,20,messages,715,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bg.jsonl,18,18,messages,2181,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cyber_wireless_iot_expanded.jsonl,18,18,messages,987,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_film_vfx.jsonl,18,18,messages,679,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_m.jsonl,18,18,messages,1797,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_power_dynamics.jsonl,18,18,messages,701,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_asm.jsonl,17,17,messages,556,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_l.jsonl,17,17,messages,1866,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_o.jsonl,17,17,messages,1867,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_hardware_expanded.jsonl,16,16,messages,914,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_p.jsonl,16,16,messages,1826,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_system_design.jsonl,16,16,messages,705,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_t.jsonl,16,16,messages,1925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_q.jsonl,15,15,messages,1736,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_v.jsonl,15,15,messages,1989,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cyber_wireless_iot.jsonl,14,14,messages,686,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_dark_psychology.jsonl,13,13,messages,1260,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_r.jsonl,13,13,messages,1792,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_w.jsonl,13,13,messages,1924,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_x.jsonl,13,13,messages,2042,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/sft/behavioral_safety_lawful_use_v1/curated_seed.jsonl,12,12,messages,424,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bm.jsonl,12,12,messages,2025,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_u.jsonl,12,12,messages,1954,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cyber_web_adv.jsonl,11,11,messages,607,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_devops.jsonl,11,11,messages,937,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_adversarial_ai.jsonl,10,10,messages,1280,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_s.jsonl,10,10,messages,1810,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_aa.jsonl,9,9,messages,2009,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bl.jsonl,9,9,messages,816,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_fraud_detection.jsonl,9,9,messages,1877,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_z.jsonl,9,9,messages,1932,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_be.jsonl,8,8,messages,763,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_evilginx3.jsonl,8,8,messages,1022,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/virelle_cinema_expanded.jsonl,8,8,messages,1510,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_programming_expanded.jsonl,7,7,messages,1341,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_shannon_pentesting.jsonl,7,7,messages,1019,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_y.jsonl,7,7,messages,2003,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_as.jsonl,6,6,messages,586,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_at.jsonl,6,6,messages,627,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_directors.jsonl,6,6,messages,2260,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ad.jsonl,5,5,messages,619,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ah.jsonl,5,5,messages,618,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_aj.jsonl,5,5,messages,626,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_al.jsonl,5,5,messages,632,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_aq.jsonl,5,5,messages,592,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ar.jsonl,5,5,messages,577,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_au.jsonl,5,5,messages,629,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_av.jsonl,5,5,messages,658,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ay.jsonl,5,5,messages,730,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bf.jsonl,5,5,messages,755,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bk.jsonl,5,5,messages,771,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bn.jsonl,5,5,messages,830,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bp.jsonl,5,5,messages,708,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cor.jsonl,5,5,messages,731,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ctx_expanded.jsonl,5,5,messages,1184,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_general_advanced.jsonl,5,5,messages,1963,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_savant.jsonl,5,5,messages,1305,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ab.jsonl,4,4,messages,534,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ai.jsonl,4,4,messages,635,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ak.jsonl,4,4,messages,678,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ao.jsonl,4,4,messages,628,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_aw.jsonl,4,4,messages,651,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ax.jsonl,4,4,messages,682,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bb.jsonl,4,4,messages,703,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bc.jsonl,4,4,messages,689,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bh.jsonl,4,4,messages,799,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bo.jsonl,4,4,messages,768,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cld.jsonl,4,4,messages,591,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cry.jsonl,4,4,messages,560,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_hardware.jsonl,4,4,messages,761,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_incident_analysis.jsonl,4,4,messages,775,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_lnx.jsonl,4,4,messages,611,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_screenwriting_music_cinema.jsonl,4,4,messages,2591,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_a_expanded.jsonl,3,3,messages,1368,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ae.jsonl,3,3,messages,621,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_af.jsonl,3,3,messages,623,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ag.jsonl,3,3,messages,636,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_am.jsonl,3,3,messages,702,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ap.jsonl,3,3,messages,599,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_az.jsonl,3,3,messages,707,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ba.jsonl,3,3,messages,688,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bd.jsonl,3,3,messages,734,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bi.jsonl,3,3,messages,732,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bj.jsonl,3,3,messages,744,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_emo_expanded.jsonl,3,3,messages,1348,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_financial_crime.jsonl,3,3,messages,906,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_malware_analysis.jsonl,3,3,messages,1576,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_proj_expanded.jsonl,3,3,messages,1274,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_rag_expanded.jsonl,3,3,messages,1368,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_stg.jsonl,3,3,messages,624,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_asd_expanded.jsonl,2,2,messages,1407,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bu_expanded.jsonl,2,2,messages,1240,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_c_expanded.jsonl,2,2,messages,1487,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_d_expanded.jsonl,2,2,messages,1358,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_dark_psych_extra.jsonl,2,2,messages,1735,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_e_expanded.jsonl,2,2,messages,1401,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ieee_fraud.jsonl,2,2,messages,1363,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_mobile_pentesting.jsonl,2,2,messages,2218,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_mobile_supply_ics.jsonl,2,2,messages,2413,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_osint.jsonl,2,2,messages,711,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_virelle_cinema.jsonl,2,2,messages,2071,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_vuln_research.jsonl,2,2,messages,1823,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ai_mlops_adv.jsonl,1,1,messages,518,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bv_expanded.jsonl,1,1,messages,1306,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bw_expanded.jsonl,1,1,messages,1334,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bx_expanded.jsonl,1,1,messages,1314,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_by_expanded.jsonl,1,1,messages,1364,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_bz_expanded.jsonl,1,1,messages,1302,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_ca_expanded.jsonl,1,1,messages,1358,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cc_expanded.jsonl,1,1,messages,1282,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_cd_expanded.jsonl,1,1,messages,1364,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
+PASS,data/upgrades/upgrade_programming.jsonl,1,1,messages,906,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

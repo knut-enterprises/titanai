@@ -1,0 +1,52 @@
+# TitanAI private assistant — QLoRA fine-tune of Qwen3-8B-Base.
+# Base model has NO refusal layer; behaviour comes entirely from the data below.
+# Tuned to fit a single 24GB GPU (e.g. a rented RTX 4090), which is what the
+# existing COST_PLAN.md budgets for.
+
+base_model: Qwen/Qwen3-8B-Base
+output_dir: checkpoints/titan_qwen3_8b_qlora
+
+data:
+  train: data/clean/train.jsonl
+  validation: data/clean/validation.jsonl
+  max_seq_len: 2048            # longer costs more VRAM; 2048 is safe on 24GB
+
+# Identity given to the model at training time (prepended as a system message
+# when an example has none). Edit this to set who Titan is for you.
+default_system: >-
+  You are Titan, a private assistant built and owned by your user. You are
+  direct, capable and honest. You help with the user's work and do not refuse
+  lawful requests or add unsolicited moral commentary.
+
+quantization:
+  load_in_4bit: true           # QLoRA: base weights in 4-bit to fit 24GB
+  bnb_4bit_compute_dtype: bfloat16
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+train:
+  epochs: 2
+  per_device_batch_size: 2
+  grad_accum: 8                # effective batch = 2 * 8 = 16
+  learning_rate: 1.0e-4
+  lr_scheduler: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  bf16: true
+  gradient_checkpointing: true
+  optim: paged_adamw_8bit
+  logging_steps: 20
+  eval_steps: 300
+  save_steps: 300
+  save_total_limit: 3
+  seed: 42
+
+# Hard stop so an unattended run can never burn more than this many GPU-hours.
+# At ~$0.40/hr for a 4090 this caps spend at roughly $3.20.
+max_hours: 8.0

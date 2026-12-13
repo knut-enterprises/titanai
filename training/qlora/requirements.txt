@@ -1,0 +1,9 @@
+# Pin majors; these versions are known to work together for Qwen3 QLoRA.
+torch>=2.4
+transformers>=4.51
+trl>=0.12
+peft>=0.13
+bitsandbytes>=0.44
+datasets>=3.0
+accelerate>=1.0
+pyyaml
